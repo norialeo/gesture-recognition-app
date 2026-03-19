@@ -46,19 +46,24 @@ computer_vision_app/
 ├── models/      # modelos e arquivos fornecidos no projeto
 ├── assets/
 
+---
 
-📦Modelos utilizados
+## 📦Modelos utilizados
 O projeto utiliza os seguintes arquivos:
   - gesture_recognizer.task
   - gesture_model.joblib
   - label_encoder.joblib
 Esses arquivos fazem parte do projeto base fornecido durante o curso.
 
-📚 Créditos
+---
+
+## 📚 Créditos
 Este projeto foi desenvolvido com base em um intensivo da Rocketseat (NLW).
 Parte da estrutura e dos arquivos base (como core/ e models/) foram fornecidos durante o curso.
 
-🔧 Contribuições e aprendizados
+---
+
+##🔧 Contribuições e aprendizados
 
 Durante o desenvolvimento, foram realizados:
   -Configuração do ambiente virtual
@@ -67,5 +72,7 @@ Durante o desenvolvimento, foram realizados:
   -Organização e entendimento da estrutura do projeto
   -Testes e validação do funcionamento da aplicação
 
-📄 Licença
+---
+
+## 📄 Licença
 Este projeto é destinado a fins educacionais.
